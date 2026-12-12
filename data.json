@@ -16,5 +16,17 @@
       "ギター",
       "ストリングス"
     ]
+  },
+  {
+    "id": "002",
+    "date": "2026-12-12",
+    "type": "video",
+    "service": "AI生成（未設定）",
+    "title": "2匹の猫の3Dアニメ（仮）",
+    "file": "media/002-video-cats.mp4",
+    "prompt": "",
+    "notes": "夜の子ども部屋で寄り添う2匹の猫の3Dアニメ（10秒）",
+    "rating": null,
+    "tags": []
   }
 ]
